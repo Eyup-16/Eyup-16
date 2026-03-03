@@ -9,12 +9,7 @@
 I'm a passionate develope, focused on building elegant, efficient solutions to real-world problems. Welcome to my GitHub profile!
 
 ### 🔭 What I'm currently working on
-- SkillBridge - Responsive web application that connecting `local skilled workers` with `customers`.
-- Personal Portfolio
-
-### 🌱 What I'm currently learning
-- Next.js
-- Laravel
+. Freelance Project
 
 ---
 
